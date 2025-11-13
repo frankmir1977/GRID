@@ -10,7 +10,7 @@ body {
 .ota {
   display: grid;
   grid-template-columns: 20% 80%;
-  grid-template-rows: 50px 300px 40px;
+  grid-template-rows: 50px auto 40px;
   border: 1px solid #000;
 
 
