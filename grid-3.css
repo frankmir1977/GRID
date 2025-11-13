@@ -45,15 +45,24 @@ body {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
   grid-template-rows: 1fr 1fr 1fr 1fr;
-  grid-gap: 10px;
-  padding: 10px;
+  grid-gap: 1%;
+  padding: 3%;
 }
 
 .ichindaki_katak {
   border: 1px solid #000;
+  object-fit: cover;
+  object-position: center;
+  cursor: pointer;
+
 
 }
 
 .rasm_it {
   width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+
+
 }
